@@ -31,16 +31,16 @@ Inspired by [safaribooks](https://github.com/lorenzodifuccia/safaribooks) by [@l
 ### Docker
 
 ```bash
-git clone https://github.com/mosaibah/oreilly-downloader.git
-cd oreilly-downloader
+git clone https://github.com/VedantMandre/claude-project.git
+cd claude-project
 docker compose up -d
 ```
 
 ### Python
 
 ```bash
-git clone https://github.com/mosaibah/oreilly-downloader.git
-cd oreilly-downloader
+git clone https://github.com/VedantMandre/claude-project.git
+cd claude-project
 python3 -m venv .venv && source .venv/bin/activate
 pip install -r requirements.txt
 python main.py
@@ -96,17 +96,17 @@ MIT
   <source
     media="(prefers-color-scheme: dark)"
     srcset="
-      https://api.star-history.com/svg?repos=Mosaibah/oreilly-ingest&type=Date&theme=dark
+      https://api.star-history.com/svg?repos=VedantMandre/claude-project&type=Date&theme=dark
     "
   />
   <source
     media="(prefers-color-scheme: light)"
     srcset="
-      https://api.star-history.com/svg?repos=Mosaibah/oreilly-ingest&type=Date
+      https://api.star-history.com/svg?repos=VedantMandre/claude-project&type=Date
     "
   />
   <img
     alt="Star History Chart"
-    src="https://api.star-history.com/svg?repos=Mosaibah/oreilly-ingest&type=Date"
+    src="https://api.star-history.com/svg?repos=VedantMandre/claude-project&type=Date"
   />
 </picture>
